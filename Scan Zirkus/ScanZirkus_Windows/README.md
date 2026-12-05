@@ -178,19 +178,19 @@ Einzelne Ports können bereits durch Windows oder andere Programme belegt sein. 
 TCP-SYN-Scan:
 
 ```bash
-sudo nmap -sS 192.168.178.47
+sudo nmap -sS xxx.xxx.xxx.xxx
 ```
 
 TCP-Connect-Scan:
 
 ```bash
-nmap -sT 192.168.178.47
+nmap -sT  xxx.xxx.xxx.xxx
 ```
 
 UDP-Scan:
 
 ```bash
-sudo nmap -sU 192.168.178.47
+sudo nmap -sU  xxx.xxx.xxx.xxx
 ```
 
 IPv6-Scan:
@@ -199,18 +199,18 @@ IPv6-Scan:
 sudo nmap -6 -sS DEINE_IPV6_ADRESSE
 ```
 
-Ein Ziel wie `192.168.178.47` ist ausschließlich IPv4. Für IPv6 muss eine echte IPv6-Adresse mit `-6` verwendet werden.
+Ein Ziel wie i xxx.xxx.xxx.xxx ist ausschließlich IPv4. Für IPv6 muss eine echte IPv6-Adresse mit `-6` verwendet werden.
 
 Weitere Scanprofile:
 
 ```bash
-sudo nmap -sF 192.168.178.47          # FIN-Scan
-sudo nmap -sN 192.168.178.47          # NULL-Scan
-sudo nmap -sX 192.168.178.47          # XMAS-Scan
-sudo nmap -sA 192.168.178.47          # ACK-Scan
-sudo nmap -sn 192.168.178.47          # Host-Discovery/ICMP
-sudo nmap -sV 192.168.178.47          # Dienst-/Versionserkennung
-sudo nmap -O 192.168.178.47           # Betriebssystem-Erkennung
+sudo nmap -sF          # FIN-Scan
+sudo nmap -sN           # NULL-Scan
+sudo nmap -sX        # XMAS-Scan
+sudo nmap -sA          # ACK-Scan
+sudo nmap -sn 7          # Host-Discovery/ICMP
+sudo nmap -sV          # Dienst-/Versionserkennung
+sudo nmap -O           # Betriebssystem-Erkennung
 sudo nmap -6 -sU DEINE_IPV6_ADRESSE   # UDP über IPv6
 ```
 
@@ -224,8 +224,8 @@ als Verbindung im Terminal sichtbar sein.
 PowerShell:
 
 ```powershell
-Test-NetConnection 192.168.178.47 -Port 22
-Test-Connection 192.168.178.47 -Count 1
+Test-NetConnection xxx.xxx.xxx.xxx -Port 22
+Test-Connection xxx.xxx.xxx.xxx -Count 1
 ```
 
 Der erste Befehl erzeugt einen TCP-Connect-Treffer, der zweite einen ICMP-
@@ -234,7 +234,7 @@ Ports kann PowerShell beispielsweise so verwendet werden:
 
 ```powershell
 22,80,443 | ForEach-Object {
-    Test-NetConnection 192.168.178.47 -Port $_ -InformationLevel Quiet
+    Test-NetConnection  xxx.xxx.xxx.xxx  -Port $_ -InformationLevel Quiet
 }
 ```
 
@@ -437,19 +437,19 @@ Some ports may already be occupied by Windows or another application. The table 
 TCP SYN scan:
 
 ```bash
-sudo nmap -sS 192.168.178.47
+sudo nmap -sS  xxx.xxx.xxx.xxx
 ```
 
 TCP connect scan:
 
 ```bash
-nmap -sT 192.168.178.47
+nmap -sT  xxx.xxx.xxx.xxx
 ```
 
 UDP scan:
 
-```bash
-sudo nmap -sU 192.168.178.47
+```bash xxx.xxx.xxx.xxx
+sudo nmap -sU 
 ```
 
 IPv6 scan:
@@ -457,19 +457,19 @@ IPv6 scan:
 ```bash
 sudo nmap -6 -sS YOUR_IPV6_ADDRESS
 ```
-
-A target such as `192.168.178.47` is IPv4 only. For IPv6, use an actual IPv6 address together with `-6`.
+ 
+A target such as xxx.xxx.xxx.xxx is IPv4 only. For IPv6, use an actual IPv6 address together with `-6`.
 
 Additional scan profiles:
 
 ```bash
-sudo nmap -sF 192.168.178.47          # FIN scan
-sudo nmap -sN 192.168.178.47          # NULL scan
-sudo nmap -sX 192.168.178.47          # XMAS scan
-sudo nmap -sA 192.168.178.47          # ACK scan
-sudo nmap -sn 192.168.178.47          # host discovery/ICMP
-sudo nmap -sV 192.168.178.47          # service/version detection
-sudo nmap -O 192.168.178.47           # OS detection
+sudo nmap -sF         # FIN scan
+sudo nmap -sN           # NULL scan
+sudo nmap -sX           # XMAS scan
+sudo nmap -sA          # ACK scan
+sudo nmap -sn           # host discovery/ICMP
+sudo nmap -sV          # service/version detection
+sudo nmap -O           # OS detection
 sudo nmap -6 -sU YOUR_IPV6_ADDRESS    # UDP over IPv6
 ```
 
@@ -483,8 +483,8 @@ still appear as a connection in the terminal without administrator rights.
 PowerShell:
 
 ```powershell
-Test-NetConnection 192.168.178.47 -Port 22
-Test-Connection 192.168.178.47 -Count 1
+Test-NetConnection xxx.xxx.xxx.xxx -Port 22
+Test-Connection xxx.xxx.xxx.xxx -Count 1
 ```
 
 The first command creates a TCP connect event; the second sends an ICMP ping
@@ -492,7 +492,7 @@ when ICMP is not blocked by a firewall. For several TCP ports:
 
 ```powershell
 22,80,443 | ForEach-Object {
-    Test-NetConnection 192.168.178.47 -Port $_ -InformationLevel Quiet
+    Test-NetConnection .xxx.xxx.xxx.xxx47 -Port $_ -InformationLevel Quiet
 }
 ```
 

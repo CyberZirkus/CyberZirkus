@@ -106,12 +106,12 @@ Nur eigene oder ausdrücklich freigegebene Systeme testen. Beispielziel:
 192.168.178.44
 
 Windows PowerShell:
-nmap -Pn -sT --reason -p 21,22,80,443 192.168.178.44
-nmap -Pn -sU --reason -p 53,123,161 192.168.178.44
+nmap -Pn -sT --reason -p 21,22,80,443 myIP
+nmap -Pn -sU --reason -p 53,123,161 myIP
 
 Linux/Kali:
-sudo nmap -Pn -sT --reason -p 21,22,80,443 192.168.178.44
-sudo nmap -Pn -sU --reason -p 53,123,161 192.168.178.44
+sudo nmap -Pn -sT --reason -p 21,22,80,443 myIP
+sudo nmap -Pn -sU --reason -p 53,123,161 myIP
 
 
 LOGS

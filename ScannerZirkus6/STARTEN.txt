@@ -1,0 +1,121 @@
+SCANNERZIRKUS 6 - STARTANLEITUNG
+================================
+
+WINDOWS - POWERSHELL
+--------------------
+
+1. PowerShell oeffnen.
+2. In den Windows-Ordner wechseln:
+
+cd "C:\Users\STUDENT\Desktop\ScannerZirkus6\Windows"
+
+3. Programm starten:
+
+py -3 .\ScannerZirkus6.py
+
+
+WINDOWS - CMD
+-------------
+
+cd /d "C:\Users\STUDENT\Desktop\ScannerZirkus6\Windows"
+py -3 ScannerZirkus6.py
+
+Direkter Start ohne cd:
+
+py -3 "C:\Users\STUDENT\Desktop\ScannerZirkus6\Windows\ScannerZirkus6.py"
+
+Alternativ kann ScannerZirkus6.bat per Doppelklick gestartet werden.
+
+
+LINUX
+-----
+
+In den Linux-Ordner wechseln:
+
+cd ~/ScannerZirkus6/Linux
+
+Einmalig ausfuehrbar machen:
+
+chmod +x scannerzirkus6.sh
+
+Starten:
+
+./scannerzirkus6.sh
+
+Oder direkt mit Python:
+
+python3 scannerzirkus6.py
+
+
+SPRACHMENUE
+-----------
+
+Beim Start eine Sprache von 1 bis 9 waehlen:
+Deutsch, English, Francais, Espanol, Italiano, Portugues,
+Polski, Nederlands oder Russisch.
+
+Die gewaehlte Sprache gilt fuer Intro sowie Interface- und Portauswahl.
+
+Beim Start spricht das Programm:
+Welcome to Port Circus.
+Unter Linux wird dafuer espeak-ng, espeak, spd-say oder festival verwendet,
+falls eines dieser Programme installiert ist.
+
+Nach dem Start der Listener spricht es ausserdem:
+Scan Circus ready. Waiting for scanner.
+
+Im Portmenue:
+4 = Ports ausschliessen. Die Eingabe wird von der Gesamtliste entfernt.
+Beispiele: 22 (TCP und UDP), tcp:22 oder udp:53.
+
+
+MENUE WAehrend des Betriebs
+---------------------------
+
+m + Enter  = zur Interface- und Portauswahl zurueckkehren
+c + Enter  = die zuletzt erkannten Scan-Ports schliessen
+q + Enter  = ScannerZirkus beenden
+
+Die Auswahl wird neu geoeffnet, ohne das Programmfenster zu schliessen.
+Mit c werden nur die gespeicherten TCP-/UDP-Listener der letzten Scan-Aktivitaet
+geschlossen. Die Scan-Erkennung bleibt aktiv; automatisches Schliessen ist aus.
+
+
+SCAN-WARNUNGEN
+--------------
+
+Bei erkannten Scan-Stufen spricht das Programm auf Englisch:
+
+Warnung:  Scan detected. Be cautious.
+Alarm:    Warning. Network scan detected.
+Kritisch: Critical alert. Network scan detected.
+
+Die Warnungen werden ab zwei verschiedenen erkannten Ports ausgelöst und laufen im
+Hintergrund, damit der Scanner weiterarbeitet.
+
+Nach einer Scan-Warnung erscheint eine Abfrage in der gewaehlten Sprache:
+ja/nein, yes/no, oui/non, si/no, sim/nao, tak/nie, ja/nee oder да/нет.
+Mit der positiven Antwort werden die zuletzt erkannten Scan-Ports geschlossen.
+Mit der negativen Antwort bleiben sie geoeffnet.
+
+
+NMAP-TEST
+---------
+
+Nur eigene oder ausdrücklich freigegebene Systeme testen. Beispielziel:
+192.168.178.44
+
+Windows PowerShell:
+nmap -Pn -sT --reason -p 21,22,80,443 192.168.178.44
+nmap -Pn -sU --reason -p 53,123,161 192.168.178.44
+
+Linux/Kali:
+sudo nmap -Pn -sT --reason -p 21,22,80,443 192.168.178.44
+sudo nmap -Pn -sU --reason -p 53,123,161 192.168.178.44
+
+
+LOGS
+----
+
+Logs und Berichte bleiben lokal in den Windows-/Linux-Ordnern.
+Die Datei .gitignore verhindert den Upload dieser Laufzeitdateien auf GitHub.

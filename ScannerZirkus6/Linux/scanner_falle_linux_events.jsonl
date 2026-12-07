@@ -1,0 +1,22 @@
+{"timestamp": "2026-12-06T21:03:11", "level": "INFO", "message": "Lausche auf 10.2.0.2:21/tcp (FTP)"}
+{"timestamp": "2026-12-06T21:03:11", "level": "INFO", "message": "Lausche auf 10.2.0.2:22/tcp (SSH)"}
+{"timestamp": "2026-12-06T21:03:11", "level": "INFO", "message": "Lausche auf 10.2.0.2:23/tcp (Telnet)"}
+{"timestamp": "2026-12-06T21:03:11", "level": "INFO", "message": "Lausche auf 10.2.0.2:25/tcp (SMTP)"}
+{"timestamp": "2026-12-06T21:03:11", "level": "INFO", "message": "Lausche auf 10.2.0.2:69/udp (TFTP)"}
+{"timestamp": "2026-12-06T21:03:11", "level": "INFO", "message": "Lausche auf 10.2.0.2:80/tcp (HTTP)"}
+{"timestamp": "2026-12-06T21:03:11", "level": "INFO", "message": "Lausche auf 10.2.0.2:110/tcp (POP3)"}
+{"timestamp": "2026-12-06T21:03:11", "level": "INFO", "message": "Lausche auf 10.2.0.2:111/udp (RPC/Portmapper)"}
+{"timestamp": "2026-12-06T21:03:11", "level": "INFO", "message": "Lausche auf 10.2.0.2:123/udp (NTP)"}
+{"timestamp": "2026-12-06T21:03:11", "level": "INFO", "message": "Lausche auf 10.2.0.2:143/tcp (IMAP)"}
+{"timestamp": "2026-12-06T21:03:11", "level": "INFO", "message": "Lausche auf 10.2.0.2:161/udp (SNMP)"}
+{"timestamp": "2026-12-06T21:03:11", "level": "INFO", "message": "Lausche auf 10.2.0.2:443/tcp (HTTPS (ohne TLS))"}
+{"timestamp": "2026-12-06T21:03:11", "level": "INFO", "message": "Lausche auf 10.2.0.2:445/tcp (SMB)"}
+{"timestamp": "2026-12-06T21:03:11", "level": "ERROR", "message": "Adresse 10.2.0.2:500/udp konnte nicht geoeffnet werden: [WinError 10013] Der Zugriff auf einen Socket war aufgrund der Zugriffsrechte des Sockets unzulässig"}
+{"timestamp": "2026-12-06T21:03:11", "level": "INFO", "message": "Lausche auf 10.2.0.2:1434/udp (MSSQL Browser)"}
+{"timestamp": "2026-12-06T21:03:11", "level": "INFO", "message": "Lausche auf 10.2.0.2:3306/tcp (MySQL)"}
+{"timestamp": "2026-12-06T21:03:11", "level": "INFO", "message": "Lausche auf 10.2.0.2:3389/tcp (RDP)"}
+{"timestamp": "2026-12-06T21:03:11", "level": "INFO", "message": "Lausche auf 10.2.0.2:5060/udp (SIP)"}
+{"timestamp": "2026-12-06T21:03:11", "level": "INFO", "message": "Lausche auf 10.2.0.2:5432/tcp (PostgreSQL)"}
+{"timestamp": "2026-12-06T21:03:11", "level": "INFO", "message": "Lausche auf 10.2.0.2:5900/tcp (VNC)"}
+{"timestamp": "2026-12-06T21:03:11", "level": "ERROR", "message": "Scan-Sniffer auf 10.2.0.2:0 (alle IP-Protokolle) nicht moeglich: [WinError 10013] Der Zugriff auf einen Socket war aufgrund der Zugriffsrechte des Sockets unzulässig"}
+{"timestamp": "2026-12-06T21:03:12", "level": "INFO", "message": "SCAN-ZIRKUS LINUX gestartet auf 10.2.0.2"}

@@ -1,0 +1,23 @@
+timestamp,level,message
+2026-12-06T21:03:11,INFO,Lausche auf 10.2.0.2:21/tcp (FTP)
+2026-12-06T21:03:11,INFO,Lausche auf 10.2.0.2:22/tcp (SSH)
+2026-12-06T21:03:11,INFO,Lausche auf 10.2.0.2:23/tcp (Telnet)
+2026-12-06T21:03:11,INFO,Lausche auf 10.2.0.2:25/tcp (SMTP)
+2026-12-06T21:03:11,INFO,Lausche auf 10.2.0.2:69/udp (TFTP)
+2026-12-06T21:03:11,INFO,Lausche auf 10.2.0.2:80/tcp (HTTP)
+2026-12-06T21:03:11,INFO,Lausche auf 10.2.0.2:110/tcp (POP3)
+2026-12-06T21:03:11,INFO,Lausche auf 10.2.0.2:111/udp (RPC/Portmapper)
+2026-12-06T21:03:11,INFO,Lausche auf 10.2.0.2:123/udp (NTP)
+2026-12-06T21:03:11,INFO,Lausche auf 10.2.0.2:143/tcp (IMAP)
+2026-12-06T21:03:11,INFO,Lausche auf 10.2.0.2:161/udp (SNMP)
+2026-12-06T21:03:11,INFO,Lausche auf 10.2.0.2:443/tcp (HTTPS (ohne TLS))
+2026-12-06T21:03:11,INFO,Lausche auf 10.2.0.2:445/tcp (SMB)
+2026-12-06T21:03:11,ERROR,Adresse 10.2.0.2:500/udp konnte nicht geoeffnet werden: [WinError 10013] Der Zugriff auf einen Socket war aufgrund der Zugriffsrechte des Sockets unzulässig
+2026-12-06T21:03:11,INFO,Lausche auf 10.2.0.2:1434/udp (MSSQL Browser)
+2026-12-06T21:03:11,INFO,Lausche auf 10.2.0.2:3306/tcp (MySQL)
+2026-12-06T21:03:11,INFO,Lausche auf 10.2.0.2:3389/tcp (RDP)
+2026-12-06T21:03:11,INFO,Lausche auf 10.2.0.2:5060/udp (SIP)
+2026-12-06T21:03:11,INFO,Lausche auf 10.2.0.2:5432/tcp (PostgreSQL)
+2026-12-06T21:03:11,INFO,Lausche auf 10.2.0.2:5900/tcp (VNC)
+2026-12-06T21:03:11,ERROR,Scan-Sniffer auf 10.2.0.2:0 (alle IP-Protokolle) nicht moeglich: [WinError 10013] Der Zugriff auf einen Socket war aufgrund der Zugriffsrechte des Sockets unzulässig
+2026-12-06T21:03:12,INFO,SCAN-ZIRKUS LINUX gestartet auf 10.2.0.2

@@ -1,0 +1,23 @@
+[2026-12-07 09:46:52] Lausche auf 192.168.178.47:21/tcp (FTP)
+[2026-12-07 09:46:52] Lausche auf 192.168.178.47:22/tcp (SSH)
+[2026-12-07 09:46:52] Lausche auf 192.168.178.47:23/tcp (Telnet)
+[2026-12-07 09:46:52] Lausche auf 192.168.178.47:25/tcp (SMTP)
+[2026-12-07 09:46:52] Adresse 192.168.178.47:53/udp konnte nicht geoeffnet werden: [WinError 10013] Der Zugriff auf einen Socket war aufgrund der Zugriffsrechte des Sockets unzulässig
+[2026-12-07 09:46:52] Lausche auf 192.168.178.47:69/udp (TFTP)
+[2026-12-07 09:46:52] Lausche auf 192.168.178.47:80/tcp (HTTP)
+[2026-12-07 09:46:52] Lausche auf 192.168.178.47:110/tcp (POP3)
+[2026-12-07 09:46:52] Lausche auf 192.168.178.47:111/udp (RPC/Portmapper)
+[2026-12-07 09:46:52] Lausche auf 192.168.178.47:123/udp (NTP)
+[2026-12-07 09:46:52] Lausche auf 192.168.178.47:143/tcp (IMAP)
+[2026-12-07 09:46:52] Lausche auf 192.168.178.47:161/udp (SNMP)
+[2026-12-07 09:46:52] Lausche auf 192.168.178.47:443/tcp (HTTPS (ohne TLS))
+[2026-12-07 09:46:52] Lausche auf 192.168.178.47:445/tcp (SMB)
+[2026-12-07 09:46:52] Adresse 192.168.178.47:500/udp konnte nicht geoeffnet werden: [WinError 10013] Der Zugriff auf einen Socket war aufgrund der Zugriffsrechte des Sockets unzulässig
+[2026-12-07 09:46:52] Lausche auf 192.168.178.47:1434/udp (MSSQL Browser)
+[2026-12-07 09:46:52] Lausche auf 192.168.178.47:3306/tcp (MySQL)
+[2026-12-07 09:46:52] Lausche auf 192.168.178.47:3389/tcp (RDP)
+[2026-12-07 09:46:52] Lausche auf 192.168.178.47:5060/udp (SIP)
+[2026-12-07 09:46:52] Lausche auf 192.168.178.47:5432/tcp (PostgreSQL)
+[2026-12-07 09:46:52] Lausche auf 192.168.178.47:5900/tcp (VNC)
+[2026-12-07 09:46:52] Scan-Sniffer aktiv auf 192.168.178.47 (IPv4)
+[2026-12-07 09:46:52] SCAN-ZIRKUS gestartet auf 192.168.178.47

@@ -82,7 +82,7 @@ Scan-Zeitfensters ausgelöst.
 
 ## Test mit Nmap
 
-Nur auf eigenen oder ausdrücklich freigegebenen Systemen testen. Beispielziel ist die lokale Scanner-Adresse `192.168.178.44`:
+Nur auf eigenen oder ausdrücklich freigegebenen Systemen testen. Beispielziel ist die lokale Scanner-Adresse `myIP`:
 
 ```powershell
 nmap -Pn -sT --reason -p 21,22,80,443 myIP

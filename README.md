@@ -20,6 +20,7 @@ Always learning, experimenting, and building things in my own lab.
 For educational use on systems I own or have permission to test.
 
 Die normalen Listener arbeiten mit IPv4 und IPv6. Die zusätzliche Scan- und ICMP-Rohpaketerkennung benötigt Administratorrechte.
+
 Important – Administrator / Root Privileges
 
 For full scan detection and access to all available scanning capabilities, the script must be executed with elevated privileges.

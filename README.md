@@ -18,3 +18,5 @@ I'm currently exploring subnetting, TCP/IP, honeypots, and Blue Team security.
 Always learning, experimenting, and building things in my own lab.
 
 For educational use on systems I own or have permission to test.
+
+Die normalen Listener arbeiten mit IPv4 und IPv6. Die zusätzliche Scan- und ICMP-Rohpaketerkennung benötigt Administratorrechte.

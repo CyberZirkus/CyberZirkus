@@ -1,6 +1,7 @@
 
 # Hey, I'm CyberZirkus 👋
 <img width="600" height="600" alt="homeworkdirartifactsscannerzirkus_github" src="https://github.com/user-attachments/assets/e198082b-72ab-468b-838d-a47f61ad61ca" />
+
 I'm passionate about networking, Python development, and defensive cybersecurity. I enjoy building practical security tools, experimenting with network protocols, and exploring how systems behave under real-world network conditions.
 
 ## 🎪 Featured Project: ScannerZirkus6

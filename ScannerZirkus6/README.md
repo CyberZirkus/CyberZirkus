@@ -119,6 +119,9 @@ On Linux / Kali, run Nmap with elevated privileges when required:
 sudo nmap -Pn -sT --reason -p 21,22,80,443 myIP
 sudo nmap -Pn -sU --reason -p 53,123,161 myIP
 ```
+Replace `myIP` with the IP address of the target system running ScannerZirkus 6. 
+Nmap can be executed locally or from another network device, 
+provided the target is reachable and the test is authorized.
 
 ## Logs and Reports
 

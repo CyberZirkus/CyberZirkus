@@ -2,6 +2,7 @@
 
 ScannerZirkus ist ein lokaler Netzwerk-Decoy/Honeypot für autorisierte Tests. Das Programm öffnet simulierte TCP-/UDP-Dienste, erkennt Zugriffe und Scanversuche und schreibt lokale Ereignisprotokolle.
 
+Die normalen Listener arbeiten mit IPv4 und IPv6. Die zusätzliche Scan- und ICMP-Rohpaketerkennung benötigt Administratorrechte.
 ## Plattformen
 
 - Windows: `Windows/ScannerZirkus6.py` und `Windows/ScannerZirkus6.bat`

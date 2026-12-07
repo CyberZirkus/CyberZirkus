@@ -1,6 +1,9 @@
 
 # Hey, I'm CyberZirkus 👋
 
+<img width="1254" height="1254" alt="Neon-Cyberzirkus mit Sicherheits-Pinguin" src="https://github.com/user-attachments/assets/fc08dc50-e528-4fe5-83d7-5bd371275d6b" />
+
+
 I'm passionate about networking, Python development, and defensive cybersecurity. I enjoy building practical security tools, experimenting with network protocols, and exploring how systems behave under real-world network conditions.
 
 ## 🎪 Featured Project: ScannerZirkus6

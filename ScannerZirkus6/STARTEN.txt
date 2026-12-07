@@ -1,5 +1,6 @@
 SCANNERZIRKUS 6 - STARTANLEITUNG
 ================================
+Die normalen Listener arbeiten mit IPv4 und IPv6. Die zusätzliche Scan- und ICMP-Rohpaketerkennung benötigt Administratorrechte.
 
 WINDOWS - POWERSHELL
 --------------------

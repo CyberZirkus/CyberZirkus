@@ -6,7 +6,7 @@ I'm passionate about networking, Python development, and defensive cybersecurity
 ## 🎪 Featured Project: ScannerZirkus6
 
 **ScannerZirkus6 – A Python-based Network Honeypot & Scan Detection Tool**
-
+![ScannerZirkus 6 – Network Decoy](images/Neon-Cyberzirkus mit Sicherheits-Pinguin.png  
 ScannerZirkus6 is a cross-platform defensive network security project designed to detect suspicious network activity, identify port scanning behavior, and simulate exposed network services.
 
 It combines active TCP/UDP listeners, simulated services, decoy ports, and raw packet inspection to provide multiple layers of network visibility.

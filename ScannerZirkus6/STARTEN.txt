@@ -112,7 +112,8 @@ NMAP-TEST
 ---------
 
 Nur eigene oder ausdrücklich freigegebene Systeme testen. Beispielziel:
-192.168.178.44
+myIP
+
 
 Windows PowerShell:
 nmap -Pn -sT --reason -p 21,22,80,443 myIP

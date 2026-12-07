@@ -75,15 +75,15 @@ Scan-Zeitfensters ausgelöst.
 Nur auf eigenen oder ausdrücklich freigegebenen Systemen testen. Beispielziel ist die lokale Scanner-Adresse `192.168.178.44`:
 
 ```powershell
-nmap -Pn -sT --reason -p 21,22,80,443 192.168.178.44
-nmap -Pn -sU --reason -p 53,123,161 192.168.178.44
+nmap -Pn -sT --reason -p 21,22,80,443 myIP
+nmap -Pn -sU --reason -p 53,123,161 myIP
 ```
 
 Linux/Kali:
 
 ```bash
-sudo nmap -Pn -sT --reason -p 21,22,80,443 192.168.178.44
-sudo nmap -Pn -sU --reason -p 53,123,161 192.168.178.44
+sudo nmap -Pn -sT --reason -p 21,22,80,443 myIP
+sudo nmap -Pn -sU --reason -p 53,123,161 myIP
 ```
 
 ## Logs

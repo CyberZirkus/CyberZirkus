@@ -1,103 +1,133 @@
+
+
 # ScannerZirkus 6
 
-ScannerZirkus ist ein lokaler Netzwerk-Decoy/Honeypot für autorisierte Tests. Das Programm öffnet simulierte TCP-/UDP-Dienste, erkennt Zugriffe und Scanversuche und schreibt lokale Ereignisprotokolle.
+ScannerZirkus is a local network decoy / honeypot designed for authorized testing. It simulates TCP and UDP services, detects incoming connections and scanning attempts, and records network activity in local event logs.
 
-Die normalen Listener arbeiten mit IPv4 und IPv6. Die zusätzliche Scan- und ICMP-Rohpaketerkennung benötigt Administratorrechte.
+The standard listeners support both IPv4 and IPv6. Additional scan detection and raw ICMP packet inspection require elevated system privileges.
 
-Important – Administrator / Root Privileges
+## Important – Administrator / Root Privileges
 
-For full scan detection and access to all available scanning capabilities, the script must be executed with elevated privileges.
+For full scan detection and access to all available packet inspection capabilities, the script must be executed with elevated privileges.
 
-Windows: Run the script as Administrator.
+- **Windows:** Run the script as Administrator.
+- **Linux:** Run the script with root privileges (using `sudo` or as root).
 
-Linux: Run the script with root privileges (using sudo or as root).
-Die normalen Listener arbeiten mit IPv4 und IPv6. Die zusätzliche Scan- und ICMP-Rohpaketerkennung benötigt Administratorrechte.
-## Plattformen
+**Note:** The standard TCP and UDP listeners can operate without elevated privileges on supported ports. However, full scan detection, including raw packet and ICMP inspection, requires administrator or root permissions.
 
-- Windows: `Windows/ScannerZirkus6.py` und `Windows/ScannerZirkus6.bat`
-- Linux: `Linux/scannerzirkus6.py` und `Linux/scannerzirkus6.sh`
+## Supported Platforms
 
-## Funktionen
+- **Windows:** `Windows/ScannerZirkus6.py` and `Windows/ScannerZirkus6.bat`
+- **Linux:** `Linux/scannerzirkus6.py` and `Linux/scannerzirkus6.sh`
 
-- IPv4- und IPv6-Interfaces auswählen
-- TCP- und UDP-Ports öffnen
-- Alle Ports, meistgenutzte Ports oder eigene Ports wählen
-- Portmenü: Ports aus der Gesamtliste ausschließen
-- Mehrsprachige Auswahl: Deutsch, Englisch, Französisch, Spanisch, Italienisch, Portugiesisch, Polnisch, Niederländisch und Russisch
-- Modernes farbiges Intro mit „Welcome to Port Circus“
-- Bereitschaftsstimme: „Scan Circus ready. Waiting for scanner.“
-- Sprachwarnungen bei Scan-Stufen: „Scan detected. Be cautious.“
-- Mehrsprachige Abfrage nach einer Scan-Warnung: Ports schließen oder geöffnet lassen
-- Rückkehr ins Auswahlmenü mit `m + Enter`
-- Nach einer Scan-Warnung mit `c + Enter` nur die erkannten TCP-/UDP-Listener schließen
-- Beenden mit `q + Enter`
-- CSV-, JSONL- und Tagesberichte für lokale Auswertung
+## Features
 
-## Windows starten
+- Select IPv4 and IPv6 network interfaces
+- Open simulated TCP and UDP ports
+- Choose all ports, commonly used ports, or custom ports
+- Port exclusion menu to remove specific ports from the selection
+- Multilingual interface: German, English, French, Spanish, Italian, Portuguese, Polish, Dutch, and Russian
+- Modern, colorful introduction featuring "Welcome to Port Circus"
+- Ready notification: "Scan Circus ready. Waiting for scanner."
+- Voice alerts for scan detection: "Scan detected. Be cautious."
+- Multilingual prompt after a scan warning, allowing users to close detected ports or leave them open
+- Return to the selection menu using `m + Enter`
+- Close only the detected TCP/UDP listeners using `c + Enter`
+- Exit the program using `q + Enter`
+- CSV, JSONL, and daily reports for local analysis
 
-PowerShell:
+## Starting on Windows
+
+Open PowerShell:
 
 ```powershell
 cd "C:\Users\STUDENT\Desktop\ScannerZirkus6\Windows"
 py -3 .\ScannerZirkus6.py
 ```
 
-Alternativ `Windows/ScannerZirkus6.bat` doppelklicken. Für Scan-/ICMP-Erkennung sollte das Programm mit Administratorrechten gestartet werden.
+Alternatively, double-click `Windows/ScannerZirkus6.bat`.
 
-## Linux starten
+**For full scan and ICMP detection, run PowerShell or the script as Administrator.**
+
+## Starting on Linux
 
 ```bash
 cd ~/ScannerZirkus6/Linux
 chmod +x scannerzirkus6.sh
-./scannerzirkus6.sh
+sudo ./scannerzirkus6.sh
 ```
 
-Für die Scan-/ICMP-Erkennung sind Root-Rechte erforderlich. Die Begrüßungsstimme nutzt optional `espeak-ng`, `espeak`, `spd-say` oder `festival`.
+Root privileges are required for full scan and ICMP detection.
 
-## Ports ausschließen
+The welcome voice optionally supports `espeak-ng`, `espeak`, `spd-say`, or `festival`.
 
-Im Portmenü `4` wählen. Die Eingabe wird von der Gesamtliste abgezogen:
+## Excluding Ports
+
+Select option `4` in the port menu.
+
+The specified ports are removed from the complete port selection.
 
 ```text
-22          TCP und UDP 22 ausschließen
-tcp:22      nur TCP 22 ausschließen
-udp:53      nur UDP 53 ausschließen
-8000-8010   einen Portbereich ausschließen
+22          Exclude TCP and UDP port 22
+tcp:22      Exclude TCP port 22 only
+udp:53      Exclude UDP port 53 only
+8000-8010   Exclude a range of ports
 ```
 
-## Ports nach einem Scan schließen
+## Closing Ports After a Scan
 
-Nach einer Scan-Warnung zeigt das laufende Programm `c` als Aktion an. Mit
-`c + Enter` werden nur die TCP-/UDP-Listener geschlossen, die in der letzten
-erkannten Scan-Aktivität gespeichert wurden. Die Scan-Erkennung selbst bleibt
-aktiv. Das ist eine manuelle Aktion; ein automatisches Schließen ist nicht
-standardmäßig eingeschaltet.
+After a scan warning, the running program displays `c` as an available action.
 
-Zusätzlich erscheint direkt nach der Scan-Warnung eine Abfrage in der gewählten
-Sprache, zum Beispiel `Gescannte Ports schliessen? [ja/nein]:`. Mit `ja` werden
-die Ports geschlossen, mit `nein` bleiben sie geöffnet.
+Press `c + Enter` to close only the TCP/UDP listeners associated with the most recently detected scan activity.
 
-Die erste Scan-Warnung wird ab zwei verschiedenen erkannten Ports innerhalb des
-Scan-Zeitfensters ausgelöst.
+The scan detection mechanism itself remains active.
 
-## Test mit Nmap
+This is a manual action. Automatic port closure is not enabled by default.
 
-Nur auf eigenen oder ausdrücklich freigegebenen Systemen testen. Beispielziel ist die lokale Scanner-Adresse `myIP`:
+Immediately after a scan warning, the program also displays a confirmation prompt in the selected language, for example:
 
-```powershell
+```text
+Close scanned ports? [yes/no]:
+```
+
+- `yes`: Close the detected ports.
+- `no`: Leave the ports open.
+
+The first scan warning is triggered when at least two different ports are detected within the configured scan detection time window.
+
+## Testing with Nmap
+
+Only test systems that you own or are explicitly authorized to assess.
+
+The example target is the local ScannerZirkus address `myIP`.
+
+**TCP scan:**
+
+```bash
 nmap -Pn -sT --reason -p 21,22,80,443 myIP
+```
+
+**UDP scan:**
+
+```bash
 nmap -Pn -sU --reason -p 53,123,161 myIP
 ```
 
-Linux/Kali:
+On Linux / Kali, run Nmap with elevated privileges when required:
 
 ```bash
 sudo nmap -Pn -sT --reason -p 21,22,80,443 myIP
 sudo nmap -Pn -sU --reason -p 53,123,161 myIP
 ```
 
-## Logs
+## Logs and Reports
 
-Logs und Berichte werden nur lokal in den jeweiligen Plattformordnern gespeichert und durch `.gitignore` vom Git-Upload ausgeschlossen.
+All logs and reports are stored locally in the respective platform directories.
 
-Weitere Startinformationen stehen in [STARTEN.txt](STARTEN.txt).
+The `.gitignore` configuration prevents these local log files and reports from being uploaded to GitHub.
+
+## Additional Information
+
+For further installation and startup instructions, see:
+
+[STARTEN.txt – Startup Instructions](https://github.com/CyberZirkus/CyberZirkus/blob/main/ScannerZirkus6/STARTEN.txt)

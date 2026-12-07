@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# ScannerZirkus-Laufzeitlogs
+Windows/scanner_falle*.log
+Windows/scanner_falle_events.*
+Windows/scanner_falle_reports/
+Linux/scanner_falle_linux*.log
+Linux/scanner_falle_linux_events.*
+Linux/scanner_falle_linux_reports/
+
+# Lokale Testergebnisse und Berichte
+*.csv
+*.jsonl
+*_reports/

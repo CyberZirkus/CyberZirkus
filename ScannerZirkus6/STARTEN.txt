@@ -1,131 +1,181 @@
-SCANNERZIRKUS 6 - STARTANLEITUNG
-================================
-Die normalen Listener arbeiten mit IPv4 und IPv6. Die zusätzliche Scan- und ICMP-Rohpaketerkennung benötigt Administratorrechte.
 
-Important – Administrator / Root Privileges
+# SCANNERZIRKUS 6 – STARTUP GUIDE
+================================
+
+The standard listeners support both IPv4 and IPv6. Additional scan detection and raw ICMP packet inspection require administrator privileges.
+
+## Important – Administrator / Root Privileges
 
 For full scan detection and access to all available scanning capabilities, the script must be executed with elevated privileges.
 
-Windows: Run the script as Administrator.
+**Windows:** Run the script as Administrator.
 
-Linux: Run the script with root privileges (using sudo or as root).
+**Linux:** Run the script with root privileges (using `sudo` or as root).
 
-WINDOWS - POWERSHELL
---------------------
+## WINDOWS – POWERSHELL
+-----------------------
 
-1. PowerShell oeffnen.
-2. In den Windows-Ordner wechseln:
+1. Open PowerShell.
+2. Navigate to the Windows directory:
 
+```powershell
 cd "C:\Users\STUDENT\Desktop\ScannerZirkus6\Windows"
+```
 
-3. Programm starten:
+3. Start the program:
 
+```powershell
 py -3 .\ScannerZirkus6.py
+```
 
+## WINDOWS – CMD
+----------------
 
-WINDOWS - CMD
--------------
-
+```cmd
 cd /d "C:\Users\STUDENT\Desktop\ScannerZirkus6\Windows"
 py -3 ScannerZirkus6.py
+```
 
-Direkter Start ohne cd:
+Direct start without changing directories:
 
+```cmd
 py -3 "C:\Users\STUDENT\Desktop\ScannerZirkus6\Windows\ScannerZirkus6.py"
+```
 
-Alternativ kann ScannerZirkus6.bat per Doppelklick gestartet werden.
+Alternatively, double-click `ScannerZirkus6.bat` to start the program.
 
+## LINUX
+--------
 
-LINUX
------
+Navigate to the Linux directory:
 
-In den Linux-Ordner wechseln:
-
+```bash
 cd ~/ScannerZirkus6/Linux
+```
 
-Einmalig ausfuehrbar machen:
+Make the startup script executable (one-time operation):
 
+```bash
 chmod +x scannerzirkus6.sh
+```
 
-Starten:
+Start the program:
 
-./scannerzirkus6.sh
+```bash
+sudo ./scannerzirkus6.sh
+```
 
-Oder direkt mit Python:
+Alternatively, start it directly with Python:
 
-python3 scannerzirkus6.py
+```bash
+sudo python3 scannerzirkus6.py
+```
 
+**Note:** Use `sudo` for full scan and ICMP detection.
 
-SPRACHMENUE
------------
+## LANGUAGE MENU
+----------------
 
-Beim Start eine Sprache von 1 bis 9 waehlen:
-Deutsch, English, Francais, Espanol, Italiano, Portugues,
-Polski, Nederlands oder Russisch.
+At startup, select a language from 1 to 9:
 
-Die gewaehlte Sprache gilt fuer Intro sowie Interface- und Portauswahl.
+German, English, French, Spanish, Italian, Portuguese, Polish, Dutch or Russian.
 
-Beim Start spricht das Programm:
-Welcome to Port Circus.
-Unter Linux wird dafuer espeak-ng, espeak, spd-say oder festival verwendet,
-falls eines dieser Programme installiert ist.
+The selected language applies to the introduction, interface selection and port selection.
 
-Nach dem Start der Listener spricht es ausserdem:
-Scan Circus ready. Waiting for scanner.
+At startup, the program announces:
 
-Im Portmenue:
-4 = Ports ausschliessen. Die Eingabe wird von der Gesamtliste entfernt.
-Beispiele: 22 (TCP und UDP), tcp:22 oder udp:53.
+"Welcome to Port Circus."
 
+On Linux, voice output uses `espeak-ng`, `espeak`, `spd-say` or `festival`, if one of these programs is installed.
 
-MENUE WAehrend des Betriebs
----------------------------
+After the listeners have started, the program also announces:
 
-m + Enter  = zur Interface- und Portauswahl zurueckkehren
-c + Enter  = die zuletzt erkannten Scan-Ports schliessen
-q + Enter  = ScannerZirkus beenden
+"Scan Circus ready. Waiting for scanner."
 
-Die Auswahl wird neu geoeffnet, ohne das Programmfenster zu schliessen.
-Mit c werden nur die gespeicherten TCP-/UDP-Listener der letzten Scan-Aktivitaet
-geschlossen. Die Scan-Erkennung bleibt aktiv; automatisches Schliessen ist aus.
+**Port menu:**
 
+`4` = Exclude ports. The specified ports are removed from the complete port selection.
 
-SCAN-WARNUNGEN
---------------
+Examples:
 
-Bei erkannten Scan-Stufen spricht das Programm auf Englisch:
+- `22` – Exclude TCP and UDP port 22
+- `tcp:22` – Exclude TCP port 22 only
+- `udp:53` – Exclude UDP port 53 only
 
-Warnung:  Scan detected. Be cautious.
-Alarm:    Warning. Network scan detected.
-Kritisch: Critical alert. Network scan detected.
+## MENU DURING OPERATION
+------------------------
 
-Die Warnungen werden ab zwei verschiedenen erkannten Ports ausgelöst und laufen im
-Hintergrund, damit der Scanner weiterarbeitet.
+| Command | Action |
+|---|---|
+| `m + Enter` | Return to interface and port selection |
+| `c + Enter` | Close the most recently detected scan ports |
+| `q + Enter` | Exit ScannerZirkus |
 
-Nach einer Scan-Warnung erscheint eine Abfrage in der gewaehlten Sprache:
-ja/nein, yes/no, oui/non, si/no, sim/nao, tak/nie, ja/nee oder да/нет.
-Mit der positiven Antwort werden die zuletzt erkannten Scan-Ports geschlossen.
-Mit der negativen Antwort bleiben sie geoeffnet.
+The selection menu reopens without closing the program window.
 
+Using `c` closes only the TCP/UDP listeners saved from the most recently detected scan activity.
 
-NMAP-TEST
----------
+Scan detection remains active. Automatic port closure is disabled by default.
 
-Nur eigene oder ausdrücklich freigegebene Systeme testen. Beispielziel:
-myIP
+## SCAN WARNINGS
+----------------
 
+For detected scan stages, the program announces the following warnings in English:
 
-Windows PowerShell:
+| Level | Voice alert |
+|---|---|
+| Warning | "Scan detected. Be cautious." |
+| Alarm | "Warning. Network scan detected." |
+| Critical | "Critical alert. Network scan detected." |
+
+Warnings are triggered when at least two different ports are detected within the configured scan detection time window.
+
+Voice alerts run in the background so that the scanner can continue operating.
+
+After a scan warning, a confirmation prompt appears in the selected language:
+
+- German: `ja/nein`
+- English: `yes/no`
+- French: `oui/non`
+- Spanish: `si/no`
+- Italian: `si/no`
+- Portuguese: `sim/nao`
+- Polish: `tak/nie`
+- Dutch: `ja/nee`
+- Russian: `да/нет`
+
+A positive response closes the most recently detected scan ports.
+
+A negative response leaves the ports open.
+
+## NMAP TEST
+------------
+
+Only test systems that you own or are explicitly authorized to assess.
+
+Example target:
+
+`myIP`
+
+**Windows PowerShell:**
+
+```powershell
 nmap -Pn -sT --reason -p 21,22,80,443 myIP
 nmap -Pn -sU --reason -p 53,123,161 myIP
+```
 
-Linux/Kali:
+**Linux / Kali:**
+
+```bash
 sudo nmap -Pn -sT --reason -p 21,22,80,443 myIP
 sudo nmap -Pn -sU --reason -p 53,123,161 myIP
+```
 
+Replace `myIP` with the IP address of the system running ScannerZirkus 6.
 
-LOGS
-----
+## LOGS
+-------
 
-Logs und Berichte bleiben lokal in den Windows-/Linux-Ordnern.
-Die Datei .gitignore verhindert den Upload dieser Laufzeitdateien auf GitHub.
+Logs and reports are stored locally in the respective Windows and Linux directories.
+
+The `.gitignore` file prevents these runtime files from being uploaded to GitHub.

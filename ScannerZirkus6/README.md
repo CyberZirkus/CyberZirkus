@@ -3,6 +3,15 @@
 ScannerZirkus ist ein lokaler Netzwerk-Decoy/Honeypot für autorisierte Tests. Das Programm öffnet simulierte TCP-/UDP-Dienste, erkennt Zugriffe und Scanversuche und schreibt lokale Ereignisprotokolle.
 
 Die normalen Listener arbeiten mit IPv4 und IPv6. Die zusätzliche Scan- und ICMP-Rohpaketerkennung benötigt Administratorrechte.
+
+Important – Administrator / Root Privileges
+
+For full scan detection and access to all available scanning capabilities, the script must be executed with elevated privileges.
+
+Windows: Run the script as Administrator.
+
+Linux: Run the script with root privileges (using sudo or as root).
+Die normalen Listener arbeiten mit IPv4 und IPv6. Die zusätzliche Scan- und ICMP-Rohpaketerkennung benötigt Administratorrechte.
 ## Plattformen
 
 - Windows: `Windows/ScannerZirkus6.py` und `Windows/ScannerZirkus6.bat`
